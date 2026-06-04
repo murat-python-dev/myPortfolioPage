@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Docker ve Kubernetes Geçişi - AWS DevOps</title>
+    <!-- Ana sayfa ile aynı renk, font ve menü stillerini kullanmak için aynı CSS dosyasını bağlıyoruz -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- MENÜ (index.html ile aynı) -->
+    <header class="site-header">
+        <div class="container header-container">
+            <div class="logo">
+                <h1><a href="index.html">Murat</a></h1>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <!-- Geçişi anlatmak için a href içine dosya ismini verdik -->
+                    <li><a href="index.html">Ana Sayfa Dön</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- YAZI DETAY İÇERİĞİ -->
+    <article class="single-post-section container">
+        
+        <!-- Yazı Başlığı ve Kapak Görseli -->
+        <header class="post-header">
+            <span class="post-date">15 Nisan 2026 | Kategori: Bulut & Konteyner Mimari</span>
+            <h1 class="post-title">Docker ve Kubernetes: Geçiş Serüveni</h1>
+            <img src="https://images.unsplash.com/photo-1623479322729-28b25c16b011?w=1200&q=80" alt="AWS ve Docker" class="post-cover-image">
+        </header>
+
+        <!-- Yazı Metni (Devamı) -->
+        <div class="post-body">
+            <p><strong>DevOps süreçlerinin</strong> kalbinde hız, güvenlik ve ölçeklenebilirlik yatmaktadır. Son projemizde, yavaş deployment süreçlerinden yakınan bir müşterimizin monolitik mimarisini tamamen AWS ortamına taşımaya karar verdik.</p>
+
+            <h2>Monolitik Yapının Sancıları</h2>
+            <p>Tek bir kod yığıntısı üzerinde çalışan sistemler, uygulamanın herhangi bir yerinde hata oluştuğunda tüm servisin çökmesine sebep oluyordu. Geliştirici ekibi yeni bir özellik çıkmak istediğinde saatler süren manuel işlemler gerekiyordu. Çözüm gayet netti: <strong>Konteynerizasyon</strong>.</p>
+            
+            <h2>Docker ve Amazon EKS Devreye Giriyor</h2>
+            <p>Öncelikle uygulamadaki bağımsız fonksiyonları böldük ve her birini birer <strong>Docker konteyneri</strong> haline getirdik. Artık elimizde birbirinden bağımsız çalışan ama birbirleriyle iletişim kurabilen ufak sistem parçacıkları (mikroservisler) vardı. Onları yönetip yük dağılımını sağlamak için ise <strong>Kubernetes</strong> (AWS ortamında EKS adıyla) kullandık.</p>
+
+            <h2>Alınan Sonuçlar ve Optimize Edilen Maliyetler</h2>
+            <p>Deployent süreleri saatlerden sadece saniyelere düştü. Trafiğin arttığı saatlerde EKS, gerekli podları saniyeler içinde otomatik olarak ayağa kaldırıyor, trafik azaldığında ise gereksiz sunucuları kapatarak maliyet avantajı sağlıyordu.</p>
+            
+            <blockquote>
+                "İyi bir DevOps altyapısı görünmezdir. Geliştirici sadece kodunu yazar, sistem o kodu saniyeler içinde kullanıcıyla güvenle buluşturur."
+            </blockquote>
+        </div>
+
+    </article>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2026 Murat - AWS DevOps Portfolyosu.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

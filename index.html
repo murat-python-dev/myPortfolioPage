@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Murat - AWS Devops Engineer</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- MENU BOLUMU (HEADER) -->
+    <header class="site-header">
+      <div class="container header-container">
+        <div class="logo">
+          <h1><a href="index.html">Murat</a></h1>
+        </div>
+        <div class="main-nav">
+          <ul>
+            <li><a href="index.html">Anasayfa</a></li>
+            <li><a href="#projeler">Projeler</a></li>
+            <li><a href="#blog">Blog</a></li>
+          </ul>
+        </div>
+      </div>
+    </header>
+    <!-- Header End -->
+
+    <!-- HAKKIMDA / KENDIMIZI ANLATTIGIMIZ ALAN (HERO SECTION) -->
+
+    <section class="about-me-section">
+      <div class="container hero-container">
+        <div class="hero-text">
+          <h2>Merhaba, Ben Murat 👋</h2>
+          <p class="intro-text">
+            AWS mimarileri tasarımı, CI/CD süreçlerinin otomasyonu ve altyapı
+            güvenliği konularında uzmanlaşmış bir AWS DevOps Mühendisiyim.
+            Şirketlerin eski sistemlerini bulut altyapısına taşıyor, mikroservis
+            geçiş süreçlerini yönetiyor ve Infrastructure as Code (IaC)
+            yaklaşımlarıyla süreçleri otomatikleştiriyorum.
+          </p>
+
+          <a href="#projeler" class="btn">Projelerimi İncele &darr;</a>
+        </div>
+        <div class="hero-image">
+          <img
+            src="https://images.unsplash.com/photo-1568602471122-7832951cc4c5?w=500&q=80"
+            alt="Profil Fotoğrafı"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJELER BOLUMU -->
+    <section id="projeler" class="projects-section">
+      <div class="container">
+        <h2 class="section-title">Projelerim</h2>
+
+        <div class="projects-grid">
+          <div class="project-card">
+            <img
+              src="https://images.unsplash.com/photo-1618401471353-b98afee0b2eb?w=600&q=80"
+              alt="Altyapı Otomasyonu"
+            />
+            <div class="project-info">
+              <h3>GitLab CI/CD & Terraform</h3>
+              <p>
+                Terraform kullanarak AWS VPC, EC2 ve RDS altyapısının sıfırdan
+                kodla oluşturulması ve GitLab üzerinden tam otomatik CI/CD
+                süreçlerinin kurulması.
+              </p>
+            </div>
+          </div>
+          <div class="project-card">
+            <img
+              src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=600&q=80"
+              alt="EKS Kubernetes"
+            />
+            <div class="project-info">
+              <h3>AWS EKS Mikroservis Dönüşümü</h3>
+              <p>
+                Monolitik uygulamanın Dockerize edilerek AWS EKS üzerinde koşan
+                Kubernetes tabanlı mikroservis mimarisine taşınması.
+              </p>
+            </div>
+          </div>
+          <div class="project-card">
+            <img
+              src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=600&q=80"
+              alt="AWS Serverless"
+            />
+
+            <div class="project-info">
+              <h3>Serverless Veri İşleme Hattı</h3>
+              <p>
+                AWS Lambda, API Gateway ve DynamoDB kullanarak tamamen sunucusuz
+                (serverless) bir mimari ile anlık verilerin işlenip
+                raporlanması.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- BLOG BÖLÜMÜ -->
+    <section id="blog" class="blog-section">
+      <div class="container">
+        <h2 class="section-title">Son Yazılarım</h2>
+        <div class="blog-list">
+          <div class="blog-item">
+            <div class="blog-image">
+              <img
+                src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=600&q=80"
+                alt="Konteyner Mimarisi"
+              />
+            </div>
+            <div class="blog-text">
+              <span class="date">15 Nisan 2026</span>
+              <h3>Docker ve Kubernetes: Geçiş Serüveni</h3>
+              <p>
+                Müşterimizin monolitik uygulamasından konteyner tabanlı
+                mikroservis mimarisine geçerken yaşadığımız zorluklar,
+                performans kazançları ve AWS üzerindeki maliyet
+                optimizasyonları...
+              </p>
+              <a href="yazi-detay.html" class="btn">Yazının Devamını Oku &rarr; </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- FOOTER -->
+     <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2026 Murat - AWS DevOps Portfolyosu. Tüm Hakları Saklıdır.</p>
+        </div>
+    </footer>
+
+    
+  </body>
+</html>

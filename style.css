@@ -1,0 +1,344 @@
+* {
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fafafa;
+    color: #333;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: all 0.3s ease;
+}
+
+ul {
+    list-style-type: none;
+}
+
+
+/* ==========================================================
+YAPISAL CSS (STRUCTURAL CSS)
+=============================================================*/
+
+.container {
+   width:90%;
+    max-width: 1100px;
+    margin:0 auto; 
+}
+
+section {
+    padding: 80px 0;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 40px;
+    color: #111;
+}
+
+/* ==========================================================
+HEADER (Tepedeki Menu)
+=============================================================*/
+
+.site-header {
+    background-color: #ffffff;
+    box-shadow: 0 4px 6px rgba(0, 0, 0,0.03);
+    padding: 20px 0;
+    position: sticky;
+    top:0;
+    z-index: 100;
+    height: 80px;
+
+}
+
+.header-container {
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100%;
+}
+
+.logo h1 a {
+    color: #2c3e50;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.main-nav ul {
+    display:flex;
+    gap:25px;
+}
+
+.main-nav a {
+    color: #555;
+    font-weight: 600;
+}
+
+.main-nav a:hover {
+    color: #0ea5e9;
+}
+
+/* ==========================================================
+HAKKIMDA (ABOUT ME) BÖLÜMÜ
+=============================================================*/
+
+.about-me-section {
+    background-color: #ffffff;
+    /* CSS'in mucizesi 'vh' birimi! 100vh = Ekranın tamamı.
+       Menümüz 80px olduğuna göre: ekran tamamından 80px çıkartıp tam ölçüyü tuttururuz */
+    min-height: calc(100vh - 80px);
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #eee;
+    padding: 0;
+}
+
+.hero-container {
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px; /* yazi ve resim arasina bosluk ekledik. */
+}
+
+.hero-text {
+    flex:1;
+}
+
+.hero-text h2 {
+    font-size: 48px;
+    color: #111;
+    margin-bottom: 20px;
+}
+
+.intro-text {
+    font-size:18px;
+    color:#555;
+    line-height:1.8;
+    margin-bottom:30px;
+}
+
+.btn {
+    display:inline-block;
+    padding: 12px 24px;
+    background-color: #111;
+    color:#fff;
+    border-radius: 6px;
+    font-weight: 500;
+    align-self: flex-start;
+}
+
+.btn:hover {
+    background-color: #0ea5e9;
+    color: #fff;
+}
+
+.hero-image {
+    flex:1;
+    display: flex;
+    justify-content: center;
+}
+
+.hero-image img {
+    width: 350px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 50%;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1); /* Golgelendirme */
+    border: 5px solid #fff; /* Fotografin etrafina beyaz cerceve */
+    transition: transform 0.3s ease; /* hover efektinde yumusak gecis icin. */
+}
+
+.hero-image img:hover {
+    transform: scale(1.05); /* Hover'da hafif büyütme efekti */
+}
+
+
+/* ==========================================================
+PROJELER BÖLÜMÜ
+=============================================================*/
+
+.projects-section {
+    background-color: #f8fafc;
+}
+
+.projects-grid {
+    display: flex;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.project-card {
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    flex: 1 1 300px;
+    box-shadow: 0 10px 15px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+}
+
+
+.project-card img {
+    width:100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+
+.project-info {
+    padding: 20px;
+}
+
+.project-info h3 {
+    font-size:20px;
+    margin-bottom: 10px;
+    color: #222;
+}
+
+.project-info p {
+   color:#666;
+   font-size:14px;
+}
+
+
+
+/* ==========================================================
+BLOG BÖLÜMÜ
+=============================================================*/
+
+.blog-section {
+    background-color: #ffffff;
+}
+
+.blog-item {
+    display: flex;
+    background-color: #fff;
+    border: 1px solid #eee;
+    border-radius:10px;
+    overflow: hidden;
+    margin-bottom:30px;
+    transition: box-shadow 0.3s ease;
+}
+
+.blog-item:hover {
+    box-shadow: 0 10px 20px rgba(0,0,0,0.06);
+}
+
+.blog-image {
+    flex:1;
+}
+
+.blog-image img {
+    width:100%;
+    height:100%;
+    min-height: 250px;
+    object-fit: cover;
+}
+
+.blog-text {
+    flex: 2; 
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.blog-text .date {
+    color: #0ea5e9;
+    font-weight: 600;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.blog-text h3 {
+    font-size: 24px;
+    margin-bottom: 15px;
+    color: #111;
+}
+
+.blog-text p {
+    color: #555;
+    margin-bottom: 25px;
+}
+
+
+/* ==========================================================
+FOOTER BÖLÜMÜ
+=============================================================*/
+
+.site-footer {
+    background-color: #111;
+    color: #aaa;
+    text-align: center;
+    padding: 30px 0;
+    margin-top: auto;
+}
+
+
+
+/* =========================================================================
+   YAZI DETAY SAYFASI (yazi-detay.html) İÇİN STİLLER
+   ========================================================================= */
+.single-post-section {
+    padding-top: 50px;
+    padding-bottom: 50px;
+    max-width: 800px;
+}
+
+.post-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.post-date {
+    color: #888;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.post-title {
+    font-size: 38px;
+    color: #111;
+    margin: 15px 0 30px;
+}
+
+.post-cover-image {
+    width: 100%;
+    border-radius: 12px;
+    margin-bottom: 30px;
+}
+
+.post-body p {
+    font-size: 18px;
+    color: #444;
+    margin-bottom: 25px;
+}
+
+.post-body h2 {
+    font-size: 28px;
+    color: #222;
+    margin: 40px 0 20px;
+}
+
+.post-body blockquote {
+    border-left: 5px solid #0ea5e9;
+    padding-left: 20px;
+    font-size: 22px;
+    font-style: italic;
+    color: #555;
+    margin: 40px 0;
+    background-color: #f0f9ff;
+    padding: 20px;
+    border-radius: 0 8px 8px 0;
+}
